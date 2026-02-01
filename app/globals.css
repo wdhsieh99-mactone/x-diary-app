@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-x-blue: #1DA1F2;
+  --color-x-black: #000000;
+  --color-x-dark: #15202B;
+  --color-x-darker: #000000;
+  --color-x-gray: #536471;
+  --color-x-light-gray: #EFF3F4;
+}
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 255, 255, 255;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #536471;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #1DA1F2;
+}
+
+/* X-style focus ring */
+.focus-ring {
+  @apply focus:outline-none focus:ring-2 focus:ring-x-blue focus:ring-offset-2;
+}
